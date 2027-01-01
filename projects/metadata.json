@@ -1,1 +1,22 @@
-[]
+[
+    {
+        "title": "Vybe ─ A Real-Time Collaborative Music Application",
+        "slug": "vybe",
+        "description": "Vybe is a real-time collaborative music queue application where people can come together in a shared listening space, contribute songs, and collectively decide what plays next through voting.",
+        "tags": [],
+        "technologies": [
+            "TypeScript",
+            "Express",
+            "PostgreSQL",
+            "Redis",
+            "Ws",
+            "Next.js",
+            "AWS",
+            "Docker"
+        ],
+        "githubUrl": "https://github.com/Amit0-dev/vybe-v2",
+        "liveUrl": null,
+        "isHosted": false,
+        "status": "Paused"
+    }
+]
